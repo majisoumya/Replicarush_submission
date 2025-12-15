@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agency.io · AI-powered Reality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">
+      <span class="logo-mark">A</span>
+      <span class="logo-text">Agency.io</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="actions">
+      <button class="mode-toggle" id="modeToggle" aria-label="Toggle color mode">🌙</button>
+      <button class="btn ghost">Book Call</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="services" data-reveal>
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="pill" data-reveal data-delay="80">Accepting new projects for Q1</div>
+        <h1 data-reveal data-delay="120">Turn your expertise into <span>AI-powered Reality</span></h1>
+        <p class="lede" data-reveal data-delay="160">
+          We help ambitious brands and startups design, build, and scale world-class digital products
+          with a focus on comprehensive design and robust engineering.
+        </p>
+        <div class="cta-row" data-reveal data-delay="200">
+          <button class="btn primary">Start Project</button>
+          <button class="btn secondary">
+            <span class="play-icon">▶</span>
+            Watch Reel
+          </button>
+        </div>
+        <div class="trusted" data-reveal data-delay="240">
+          <p class="trusted-label">Trusted by innovative teams</p>
+          <div class="logo-row">
+            <span>Company A</span><span>Startup B</span><span>Enterprise C</span><span>Tech D</span><span>Global E</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split" id="work" data-reveal>
+      <div class="split-text" data-reveal>
+        <h2 data-reveal data-delay="60">Stop wrestling with <span>legacy codebases</span></h2>
+        <p data-reveal data-delay="90">
+          Our modern approach allows you to bypass technical debt and focus on what matters: delivering value to your customers.
+          We handle the complexity so you don’t have to.
+        </p>
+        <ul class="checklist">
+          <li data-reveal data-delay="120"><span class="check">✓</span> Reduce development time by 50%</li>
+          <li data-reveal data-delay="150"><span class="check">✓</span> Pixel-perfect implementation</li>
+          <li data-reveal data-delay="180"><span class="check">✓</span> Enterprise-grade security</li>
+          <li data-reveal data-delay="210"><span class="check">✓</span> Scalable architecture default</li>
+        </ul>
+      </div>
+      <div class="split-card" data-reveal data-delay="180">
+        <svg class="bars-visual" viewBox="0 0 160 160" aria-hidden="true">
+          <g fill="none" stroke="#8b8cec" stroke-width="10" stroke-linecap="round">
+            <line x1="35" y1="120" x2="35" y2="80"/>
+            <line x1="70" y1="120" x2="70" y2="60"/>
+            <line x1="105" y1="120" x2="105" y2="42"/>
+            <line x1="130" y1="120" x2="130" y2="75"/>
+          </g>
+          <defs>
+            <linearGradient id="barGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#a9a4ff" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#8b8cec" stop-opacity="0.4"/>
+            </linearGradient>
+          </defs>
+          <rect x="25" y="30" width="110" height="100" fill="url(#barGlow)" opacity="0.12" rx="12"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="audiences" id="audiences" data-reveal>
+      <div class="section-header" data-reveal data-delay="60">
+        <h2>Tailored for every stage</h2>
+        <p class="lede small">
+          Whether you are just starting out or scaling up, we have the specialized workflows to support your growth.
+        </p>
+      </div>
+      <div class="audience-grid">
+        <article class="audience-card" data-reveal data-delay="120">
+          <div class="audience-icon yellow">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f5a623" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Startups</h3>
+          <p>Move fast and break nothing. Get your MVP to market in record time with our rapid deployment pipelines.</p>
+          <a class="card-link" href="#">Learn more →</a>
+        </article>
+
+        <article class="audience-card" data-reveal data-delay="180">
+          <div class="audience-icon purple">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6a36ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v5c0 5-3 9-7 11-4-2-7-6-7-11V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Enterprises</h3>
+          <p>Robust, compliant, and scalable. We build systems that can handle millions of users from day one.</p>
+          <a class="card-link" href="#">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="process" id="process" data-reveal>
+      <h2>How we work</h2>
+      <div class="process-grid">
+        <div class="process-item right" data-reveal data-delay="60">
+          <div class="step">Step 01</div>
+          <h3>Explore</h3>
+          <p>We deep dive into your business goals and technical requirements to map out the perfect solution.</p>
+          <div class="icon-card">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#6a36ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polygon points="12 7 15 12 9 12 12 17" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="process-item left" data-reveal data-delay="120">
+          <div class="step">Step 02</div>
+          <h3>Design</h3>
+          <p>Our UI/UX experts craft stunning, user-centric interfaces that align with your brand identity.</p>
+          <div class="icon-card">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#6a36ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19l-7 2 2-7L17 4a2.8 2.8 0 114 4L12 19z"/>
+              <path d="M15 6l3 3"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="process-item right" data-reveal data-delay="180">
+          <div class="step">Step 03</div>
+          <h3>Build</h3>
+          <p>We develop your product using modern tech stacks, ensuring performance, accessibility, and scalability.</p>
+          <div class="icon-card">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#6a36ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l-5-6 5-6" />
+              <path d="M15 6l5 6-5 6" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="timeline"></div>
+    </section>
+
+    <section class="comparison" id="pricing" data-reveal>
+      <h2>Why choose us?</h2>
+      <div class="compare-grid">
+        <div class="compare-col label">
+          <span class="muted-label">Criteria</span>
+          <span>Delivery Speed</span>
+          <span>Code Quality</span>
+          <span>Design</span>
+          <span>Scalability</span>
+        </div>
+        <div class="compare-col">
+          <span class="muted-label">Agencies</span>
+          <span>Slow (Months)</span>
+          <span>Variable</span>
+          <span>Outsourced</span>
+          <span>Often overlooked</span>
+        </div>
+        <div class="compare-col">
+          <span class="muted-label">Freelancers</span>
+          <span>Inconsistent</span>
+          <span>Variable</span>
+          <span>Limited</span>
+          <span>Rarely priority</span>
+        </div>
+        <div class="compare-col highlight-card">
+          <span class="muted-label main">Agency.io</span>
+          <span class="highlight">Rapid (Weeks)</span>
+          <span class="highlight">Standardized & Audited</span>
+          <span class="highlight">In-house Expert Choice</span>
+          <span class="highlight">Built-in Foundation</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" data-reveal>
+      <h2>Ready to build the future?</h2>
+      <p>Join hundreds of founders and enterprise leaders who trust us with their digital transformation.</p>
+      <button class="btn inverted">Book your consultation</button>
+    </section>
+  </main>
+
+  <footer class="footer" data-reveal>
+    <div class="footer-brand">
+      <div class="logo">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Agency.io</span>
+      </div>
+      <p>
+        Crafting digital experiences with precision and passion. Based in San Francisco, working globally.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="#">Case Studies</a>
+      <a href="#">Design System</a>
+      <a href="#">Help Center</a>
+    </div>
+    <div class="footer-col">
+      <h4>Stay included</h4>
+      <p>Subscribe to our newsletter for the latest design trends.</p>
+      <div class="input-wrap">
+        <input type="email" placeholder="Enter your email">
+        <button aria-label="Submit email">➜</button>
+      </div>
+      <div class="socials">
+        <a aria-label="Twitter" href="#">🐦</a>
+        <a aria-label="GitHub" href="#">🐙</a>
+      </div>
+    </div>
+    <div class="footer-note">© 2024 Agency.io. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
